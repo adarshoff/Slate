@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+**/build/
+.kotlin/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.log
+hs_err_pid*.log
+# on-device model files - side-loaded, never committed
+*.task
+*.bin
+*.tflite
+/models/
