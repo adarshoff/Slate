@@ -1,6 +1,6 @@
 # Slate
 
-An offline, on-device classroom AI for low-connectivity schools — iQOO City Battles build.
+An offline, on-device classroom AI for low-connectivity schools.
 
 Every AI agent runs on the phone via **MediaPipe LLM Inference (Gemma)**. Classroom
 phones sync over a local **Nearby Connections** mesh. The cloud is used for one

@@ -7,7 +7,7 @@ import com.slate.app.data.SessionStore
 
 /**
  * Application entry point. Holds the process-wide singletons.
- * No DI framework yet - a hand-rolled service locator keeps the hackathon build lean.
+ * No DI framework yet - a hand-rolled service locator keeps the build lean.
  */
 class SlateApp : Application() {
 
