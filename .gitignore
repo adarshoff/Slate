@@ -18,3 +18,8 @@ hs_err_pid*.log
 *.bin
 *.tflite
 /models/
+
+# NCERT source PDFs are downloaded by tools/ncert/build_ncert_db.py
+tools/ncert/pdfs/
+__pycache__/
+*.err
